@@ -20,8 +20,8 @@ import axios from 'axios';
       Jangan memakai 'localhost' pada HP fisik.
    ================================================================== */
 
-const USE_REMOTE_API = false;
-const REMOTE_API_URL = 'https://digicamvault-api.vercel.app/api';
+const USE_REMOTE_API = true;
+const REMOTE_API_URL = 'https://digicam-vault-ta-ppb-nurul-kumala.vercel.app/api';
 const MANUAL_LOCAL_HOST = '192.168.255.205';
 const LOCAL_PORT = 3000;
 
