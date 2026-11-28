@@ -158,6 +158,20 @@ function WebGlobalStyles() {
           border-color 160ms ease,
           opacity 150ms ease;
       }
+      @keyframes digicam-shimmer {
+        0% { background-position: -200% 0; }
+        100% { background-position: 200% 0; }
+      }
+      [data-shimmer="true"] {
+        background: linear-gradient(
+          100deg,
+          #F4F0E8 25%,
+          #ECE5D8 50%,
+          #F4F0E8 75%
+        ) !important;
+        background-size: 200% 100% !important;
+        animation: digicam-shimmer 1.45s ease-in-out infinite;
+      }
       ::selection { background: ${colors.amberSoft}; color: ${colors.ink}; }
       ::-webkit-scrollbar { width: 9px; height: 9px; }
       ::-webkit-scrollbar-track { background: transparent; }

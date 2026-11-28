@@ -1,8 +1,9 @@
 import React from 'react';
-import { Image, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
+import SmartImage from '../../components/SmartImage';
 import { APP_META, PROFILE } from '../../constants/profile';
 import { useResponsive } from '../../hooks/useResponsive';
 import { colors, radius, shadows } from '../../theme';
@@ -68,10 +69,10 @@ export default function ProfileScreen() {
             <>
               <View style={styles.desktopHeroCard}>
                 <View style={styles.desktopBannerWrap}>
-                  <Image
+                  <SmartImage
                     source={PROFILE_BANNER}
                     style={styles.bannerImage}
-                    resizeMode="cover"
+                    iconSize={34}
                     accessibilityLabel="Foto kamera digital vintage di atas meja kayu"
                   />
                   <LinearGradient
@@ -180,10 +181,10 @@ export default function ProfileScreen() {
               <View style={styles.heroSection}>
                 <View style={styles.bannerShadow}>
                   <View style={styles.bannerFrame}>
-                    <Image
+                    <SmartImage
                       source={PROFILE_BANNER}
                       style={styles.bannerImage}
-                      resizeMode="cover"
+                      iconSize={34}
                       accessibilityLabel="Foto kamera digital vintage di atas meja kayu"
                     />
                   </View>

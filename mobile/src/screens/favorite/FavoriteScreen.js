@@ -130,6 +130,9 @@ export default function FavoriteScreen({ navigation }) {
         data={gridData}
         keyExtractor={(item) => String(item.id)}
         numColumns={gridColumns}
+        initialNumToRender={6}
+        maxToRenderPerBatch={4}
+        windowSize={5}
         renderItem={({ item }) =>
           item.__spacer ? (
             <View style={styles.cell} />
