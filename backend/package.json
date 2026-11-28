@@ -1,0 +1,28 @@
+{
+  "name": "digicamvault-backend",
+  "version": "1.0.0",
+  "description": "RESTful API untuk DigicamVault - Katalog Kamera Digital Vintage & Panduan Setting",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": [
+    "digicam",
+    "express",
+    "supabase",
+    "rest-api"
+  ],
+  "author": "Nurul Kumala",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.119.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0"
+  }
+}

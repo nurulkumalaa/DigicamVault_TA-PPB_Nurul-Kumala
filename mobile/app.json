@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "DigicamVault",
+    "slug": "digicamvault",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F8F7F4",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.digicamvault.app"
+    },
+    "android": {
+      "package": "com.digicamvault.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#F8F7F4",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/favicon.png",
+      "name": "DigicamVault",
+      "shortName": "DigicamVault",
+      "description": "Katalog kamera digital vintage era 2000-an, eksplor mood warna, dan panduan setting foto retro.",
+      "lang": "id",
+      "display": "standalone",
+      "themeColor": "#F8F6F1",
+      "backgroundColor": "#F8F6F1",
+      "orientation": "any"
+    },
+    "plugins": [
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 220,
+          "resizeMode": "contain",
+          "backgroundColor": "#F8F7F4",
+          "dark": {
+            "backgroundColor": "#F8F7F4"
+          }
+        }
+      ]
+    ]
+  }
+}
