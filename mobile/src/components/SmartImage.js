@@ -13,14 +13,6 @@ function extractWebSourceUri(source) {
   return null;
 }
 
-/**
- * Komponen gambar pintar dengan Lazy Loading berbasis Viewport:
- * - Di Web: menggunakan IntersectionObserver + <img loading="lazy" decoding="async">
- *   sehingga gambar baru diunduh saat benar-benar masuk ke viewport (hemat resource).
- * - Menampilkan placeholder shimmer hangat agar tata letak tidak bergeser (CLS = 0),
- *   lalu gambar muncul dengan transisi fade-in yang halus.
- * - Fallback otomatis ke ikon kamera jika URL kosong atau gagal dimuat.
- */
 export default function SmartImage({
   uri,
   source,

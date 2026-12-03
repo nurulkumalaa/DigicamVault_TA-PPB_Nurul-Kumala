@@ -101,7 +101,8 @@ self.addEventListener('fetch', (event) => {
         cache.match(request).then((cached) => {
           const networkFetch = fetch(request)
             .then((response) => {
-              if (response && response.ok) {
+              // Foto dari domain API berstatus opaque (ok = false), tetap disimpan.
+              if (response && (response.ok || response.type === 'opaque')) {
                 cache.put(request, response.clone());
               }
               return response;
